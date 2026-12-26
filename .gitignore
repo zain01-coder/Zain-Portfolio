@@ -1,0 +1,23 @@
+# Claude Code settings and skills
+.claude/
+
+# Old copies of the site, kept only on this computer
+/backup-*/
+/light-dark-version/
+
+# Original logo images: large, and not used by the site
+/portfolio/design/
+
+# Installed packages and builds
+node_modules/
+dist/
+
+# Local and secret settings
+*.local
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+Thumbs.db
